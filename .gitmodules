@@ -1,0 +1,6 @@
+[submodule "refs/hyprmon"]
+	path = refs/hyprmon
+	url = https://github.com/erans/hyprmon
+[submodule "refs/niri"]
+	path = refs/niri
+	url = https://github.com/YaLTeR/niri
