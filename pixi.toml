@@ -11,5 +11,14 @@ version = "0.1.0"
 python = ">=3.12"
 
 [pypi-dependencies]
+nirimon = { path = ".", editable = true }
 textual = "*"
 tyro = "*"
+
+[tasks.nirimon]
+cmd = "python -m nirimon"
+description = "Run the NiriMon TUI"
+
+[tasks.export]
+cmd = "python -m nirimon export"
+description = "Export current output configuration as niri KDL"
